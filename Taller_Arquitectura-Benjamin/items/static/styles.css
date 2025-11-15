@@ -1,0 +1,226 @@
+body {
+    font-family: Inter, Arial, sans-serif;
+    background: #2da3ca;
+    color: #222;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;   /* Para centrar vertical */
+}
+
+/* Caja principal */
+.container {
+    max-width: 420px;        
+    width: 100%;
+    background: #fff;
+    padding: 32px 28px;
+    border-radius: 16px;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+    justify-content: center; /* centro horizontal */
+    align-items: center;     /* centro vertical */
+    text-align: center;
+    transition: 0.3s;
+}
+
+/* Encabezados */
+h1, h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #333;
+    font-weight: 600;
+}
+
+/* Inputs */
+form label {
+    display: block;
+    margin-top: 12px;
+    text-align: left;
+    font-size: 14px;
+    font-weight: 500;
+    color: #444;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 14px;
+    background: #f9f9f9;
+    transition: 0.3s;
+    box-sizing: border-box;
+}
+
+form input:focus, form textarea:focus {
+    border-color: #4e54c8;
+    background: #fff;
+    box-shadow: 0 0 6px rgba(78, 84, 200, 0.2);
+    outline: none;
+}
+
+/* Botones */
+button, .btn {
+    display: inline-block;
+    padding: 12px;
+    border: none;
+    border-radius: 30px;  /* Botón redondeado tipo neumorfismo */
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    margin-top: 20px;
+    transition: all 0.3s;
+    width: 100%;
+}
+
+.btn {
+    background: #4e54c8;
+    color: #fff;
+    text-decoration: none;
+    text-align: center;
+}
+
+.btn:hover {
+    background: #3b40a4;
+    transform: translateY(-2px);
+}
+
+/* Lista de items */
+.item {
+    padding: 16px;
+    border-radius: 12px;
+    margin-top: 12px;
+    background: #fafafa;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    text-align: left;
+}
+
+.item h3 {
+    margin: 0 0 6px 0;
+}
+
+.actions {
+    margin-top: 8px;
+}
+
+.actions button {
+    width: auto;
+    padding: 8px 16px;
+    border-radius: 8px;
+    margin-right: 8px;
+    background: #2b6cb0;
+    color: #fff;
+    font-size: 14px;
+}
+
+.actions button:hover {
+    background: #234e85;
+}
+
+/* Alertas */
+.alert {
+    background: #ffe5e5;
+    color: #a00;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    text-align: left;
+}
+
+/* Login específico */
+.login-box {
+    max-width: 400px;
+    padding: 36px 28px;
+    border-radius: 20px;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.1);
+    background: #fff;
+    text-align: center;
+}
+
+.login-box h2 {
+    margin-bottom: 24px;
+    font-size: 22px;
+    font-weight: 600;
+    color: #333;
+}
+
+.login-box form {
+    text-align: left;
+}
+
+.login-box label {
+    display: block;
+    margin-top: 12px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #444;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    font-size: 14px;
+    background: #f9f9f9;
+    transition: 0.3s;
+    box-sizing: border-box;
+}
+
+.login-box input:focus {
+    border-color: #4e54c8;
+    background: #fff;
+    box-shadow: 0 0 6px rgba(78, 84, 200, 0.25);
+    outline: none;
+}
+
+.login-box button {
+    margin-top: 24px;
+    padding: 14px;
+    border: none;
+    border-radius: 30px;
+    width: 100%;
+    font-size: 15px;
+    font-weight: 600;
+    background: #4e54c8;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.login-box button:hover {
+    background: #3b40a4;
+    transform: translateY(-2px);
+}
+.logout-btn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background: red;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.logout-btn:hover {
+    background: darkred;
+}
+#resultado {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+#resultado h3 {
+    margin-top: 0;
+    color: #0077b6;
+}
+#resultado p {
+    margin: 5px 0;
+}
